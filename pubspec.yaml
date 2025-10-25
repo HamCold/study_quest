@@ -1,0 +1,64 @@
+# pubspec.yaml
+
+name: study_quest_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# ... (bagian version dan environment tetap sama)
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # Notifikasi lokal (opsional)
+  awesome_notifications: ^0.10.1
+
+  # Database lokal Isar (kompatibel dengan Flutter 3.35.6 / Dart 3.9.2)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+
+  # Untuk menyimpan dan membaca file lokal (wajib untuk Isar)
+  path_provider: ^2.1.5
+
+  # Format tanggal dan waktu
+  intl: ^0.20.2
+
+  # --- PENAMBAHAN BARU UNTUK LOKALISASI DI SINI ---
+  flutter_localizations: # <-- INI YANG PALING PENTING
+    sdk: flutter
+  # ---------------------------------------------
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices.
+  flutter_lints: ^5.0.0
+
+  # Generator schema Isar (harus sama versi dengan isar)
+  isar_generator: ^3.1.0+1
+
+  # Untuk menjalankan generator otomatis (build_runner)
+  build_runner: ^2.4.13
+# ... (bagian flutter: uses-material-design: true tetap sama)
+
+# The following section is specific to Flutter packages.
+flutter:
+  # BARIS INI KRITIS: Memastikan Font Material Icons dimuat.
+  # Jika baris ini hilang, semua ikon (Icons.xyz) akan hilang.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
